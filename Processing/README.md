@@ -1,1 +1,1 @@
-
+Solo hay que posicionar el mouse sobre el rectangulo correspondiente a los botones de la interface grafica y hacer click secundario sobre ellos. Le envia la señal a arduino para que encienda los led del shield correspondiente.
